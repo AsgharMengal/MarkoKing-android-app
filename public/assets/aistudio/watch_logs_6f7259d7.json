@@ -1,0 +1,426 @@
+[
+    {
+        "userid": "872505",
+        "ip": "223.123.115.229",
+        "channel_id": "ch_green_ent",
+        "channel_name": "Green Ent.",
+        "watch_seconds": 2,
+        "date": "2026-11-29 17:46:39"
+    },
+    {
+        "userid": "872505",
+        "ip": "223.123.115.229",
+        "channel_id": "ch_a_plus",
+        "channel_name": "A Plus",
+        "watch_seconds": 3,
+        "date": "2026-11-29 17:46:44"
+    },
+    {
+        "userid": "383809",
+        "ip": "223.123.115.229",
+        "channel_id": "ch_green_ent",
+        "channel_name": "Green Ent.",
+        "watch_seconds": 15,
+        "date": "2026-11-29 17:48:29"
+    },
+    {
+        "userid": "383809",
+        "ip": "223.123.115.229",
+        "channel_id": "ch_green_ent",
+        "channel_name": "Green Ent.",
+        "watch_seconds": 15,
+        "date": "2026-11-29 17:48:44"
+    },
+    {
+        "userid": "383809",
+        "ip": "223.123.115.229",
+        "channel_id": "ch_green_ent",
+        "channel_name": "Green Ent.",
+        "watch_seconds": 1,
+        "date": "2026-11-29 17:48:59"
+    },
+    {
+        "userid": "383809",
+        "ip": "223.123.115.229",
+        "channel_id": "ch_green_ent",
+        "channel_name": "Green Ent.",
+        "watch_seconds": 1,
+        "date": "2026-11-29 17:50:30"
+    },
+    {
+        "userid": "490498",
+        "ip": "223.123.115.229",
+        "channel_id": "ch_green_ent",
+        "channel_name": "Green Ent.",
+        "watch_seconds": 15,
+        "date": "2026-11-29 17:56:08"
+    },
+    {
+        "userid": "490498",
+        "ip": "223.123.115.229",
+        "channel_id": "ch_cnn",
+        "channel_name": "CNN",
+        "watch_seconds": 5,
+        "date": "2026-11-29 17:56:14"
+    },
+    {
+        "userid": "490498",
+        "ip": "223.123.115.229",
+        "channel_id": "ch_madni_channel",
+        "channel_name": "Madni Channel",
+        "watch_seconds": 3,
+        "date": "2026-11-29 17:56:17"
+    },
+    {
+        "userid": "490498",
+        "ip": "223.123.115.229",
+        "channel_id": "z_madni",
+        "channel_name": "Madni Channel",
+        "watch_seconds": 5,
+        "date": "2026-11-29 17:56:22"
+    },
+    {
+        "userid": "490498",
+        "ip": "223.123.115.229",
+        "channel_id": "ch_green_ent",
+        "channel_name": "Green Ent.",
+        "watch_seconds": 4,
+        "date": "2026-11-29 17:56:28"
+    },
+    {
+        "userid": "490498",
+        "ip": "223.123.115.229",
+        "channel_id": "ch_green_ent",
+        "channel_name": "Green Ent.",
+        "watch_seconds": 1,
+        "date": "2026-11-29 17:56:28"
+    },
+    {
+        "userid": "490498",
+        "ip": "223.123.115.229",
+        "channel_id": "ch_green_ent",
+        "channel_name": "Green Ent.",
+        "watch_seconds": 10,
+        "date": "2026-11-29 17:56:38"
+    },
+    {
+        "userid": "490498",
+        "ip": "223.123.115.229",
+        "channel_id": "ch_green_ent",
+        "channel_name": "Green Ent.",
+        "watch_seconds": 15,
+        "date": "2026-11-29 17:56:53"
+    },
+    {
+        "userid": "490498",
+        "ip": "223.123.115.229",
+        "channel_id": "ch_green_ent",
+        "channel_name": "Green Ent.",
+        "watch_seconds": 7,
+        "date": "2026-11-29 17:57:08"
+    },
+    {
+        "userid": "490498",
+        "ip": "223.123.115.229",
+        "channel_id": "ch_green_ent",
+        "channel_name": "Green Ent.",
+        "watch_seconds": 14,
+        "date": "2026-11-29 17:57:23"
+    },
+    {
+        "userid": "490498",
+        "ip": "223.123.115.229",
+        "channel_id": "ch_green_ent",
+        "channel_name": "Green Ent.",
+        "watch_seconds": 14,
+        "date": "2026-11-29 17:57:38"
+    },
+    {
+        "userid": "490498",
+        "ip": "223.123.115.229",
+        "channel_id": "ch_green_ent",
+        "channel_name": "Green Ent.",
+        "watch_seconds": 14,
+        "date": "2026-11-29 17:57:53"
+    },
+    {
+        "userid": "490498",
+        "ip": "223.123.115.229",
+        "channel_id": "ch_green_ent",
+        "channel_name": "Green Ent.",
+        "watch_seconds": 15,
+        "date": "2026-11-29 17:58:08"
+    },
+    {
+        "userid": "490498",
+        "ip": "223.123.115.229",
+        "channel_id": "ch_sab_tv",
+        "channel_name": "Sab TV",
+        "watch_seconds": 7,
+        "date": "2026-11-29 17:58:16"
+    },
+    {
+        "userid": "490498",
+        "ip": "223.123.115.229",
+        "channel_id": "ch_green_ent",
+        "channel_name": "Green Ent.",
+        "watch_seconds": 1,
+        "date": "2026-11-29 17:58:18"
+    },
+    {
+        "userid": "490498",
+        "ip": "223.123.115.229",
+        "channel_id": "ch_green_ent",
+        "channel_name": "Green Ent.",
+        "watch_seconds": 1,
+        "date": "2026-11-29 17:58:21"
+    },
+    {
+        "userid": "490498",
+        "ip": "223.123.115.229",
+        "channel_id": "ch_green_ent",
+        "channel_name": "Green Ent.",
+        "watch_seconds": 3,
+        "date": "2026-11-29 17:58:23"
+    },
+    {
+        "userid": "490498",
+        "ip": "223.123.115.229",
+        "channel_id": "ch_green_ent",
+        "channel_name": "Green Ent.",
+        "watch_seconds": 10,
+        "date": "2026-11-29 17:58:39"
+    },
+    {
+        "userid": "490498",
+        "ip": "223.123.115.229",
+        "channel_id": "ch_green_ent",
+        "channel_name": "Green Ent.",
+        "watch_seconds": 15,
+        "date": "2026-11-29 17:58:53"
+    },
+    {
+        "userid": "872505",
+        "ip": "223.123.115.229",
+        "channel_id": "ch_a_plus",
+        "channel_name": "A Plus",
+        "watch_seconds": 12,
+        "date": "2026-11-29 17:59:00"
+    },
+    {
+        "userid": "869338",
+        "ip": "37.111.180.83",
+        "channel_id": "ch_green_ent",
+        "channel_name": "Green Ent.",
+        "watch_seconds": 6,
+        "date": "2026-11-30 06:33:59"
+    },
+    {
+        "userid": "869338",
+        "ip": "37.111.180.83",
+        "channel_id": "ch_green_ent",
+        "channel_name": "Green Ent.",
+        "watch_seconds": 15,
+        "date": "2026-11-30 06:34:14"
+    },
+    {
+        "userid": "869338",
+        "ip": "37.111.180.83",
+        "channel_id": "ch_green_ent",
+        "channel_name": "Green Ent.",
+        "watch_seconds": 15,
+        "date": "2026-11-30 06:34:30"
+    },
+    {
+        "userid": "869338",
+        "ip": "37.111.180.83",
+        "channel_id": "ch_green_ent",
+        "channel_name": "Green Ent.",
+        "watch_seconds": 15,
+        "date": "2026-11-30 06:34:44"
+    },
+    {
+        "userid": "869338",
+        "ip": "37.111.180.83",
+        "channel_id": "ch_green_ent",
+        "channel_name": "Green Ent.",
+        "watch_seconds": 17,
+        "date": "2026-11-30 06:35:14"
+    },
+    {
+        "userid": "869338",
+        "ip": "223.123.110.129",
+        "channel_id": "ch_green_ent",
+        "channel_name": "Green Ent.",
+        "watch_seconds": 15,
+        "date": "2026-11-30 22:54:12"
+    },
+    {
+        "userid": "869338",
+        "ip": "223.123.110.129",
+        "channel_id": "ch_green_ent",
+        "channel_name": "Green Ent.",
+        "watch_seconds": 15,
+        "date": "2026-11-30 22:54:27"
+    },
+    {
+        "userid": "869338",
+        "ip": "223.123.110.129",
+        "channel_id": "ch_green_ent",
+        "channel_name": "Green Ent.",
+        "watch_seconds": 15,
+        "date": "2026-11-30 22:54:42"
+    },
+    {
+        "userid": "869338",
+        "ip": "223.123.110.129",
+        "channel_id": "ch_geo_ent",
+        "channel_name": "Geo Ent.",
+        "watch_seconds": 11,
+        "date": "2026-11-30 22:54:53"
+    },
+    {
+        "userid": "869338",
+        "ip": "223.123.110.129",
+        "channel_id": "ch_geo_ent",
+        "channel_name": "Geo Ent.",
+        "watch_seconds": 4,
+        "date": "2026-11-30 22:54:57"
+    },
+    {
+        "userid": "869338",
+        "ip": "223.123.110.129",
+        "channel_id": "ch_green_ent",
+        "channel_name": "Green Ent.",
+        "watch_seconds": 12,
+        "date": "2026-11-30 22:55:41"
+    },
+    {
+        "userid": "869338",
+        "ip": "223.123.110.129",
+        "channel_id": "ch_geo_ent",
+        "channel_name": "Geo Ent.",
+        "watch_seconds": 15,
+        "date": "2026-11-30 22:56:09"
+    },
+    {
+        "userid": "869338",
+        "ip": "223.123.110.129",
+        "channel_id": "ch_green_ent",
+        "channel_name": "Green Ent.",
+        "watch_seconds": 4,
+        "date": "2026-11-30 22:56:15"
+    },
+    {
+        "userid": "869338",
+        "ip": "223.123.110.129",
+        "channel_id": "ch_green_ent",
+        "channel_name": "Green Ent.",
+        "watch_seconds": 10,
+        "date": "2026-11-30 22:56:25"
+    },
+    {
+        "userid": "869338",
+        "ip": "223.123.110.129",
+        "channel_id": "ch_green_ent",
+        "channel_name": "Green Ent.",
+        "watch_seconds": 15,
+        "date": "2026-11-30 22:56:39"
+    },
+    {
+        "userid": "869338",
+        "ip": "223.123.110.129",
+        "channel_id": "ch_green_ent",
+        "channel_name": "Green Ent.",
+        "watch_seconds": 15,
+        "date": "2026-11-30 22:56:54"
+    },
+    {
+        "userid": "869338",
+        "ip": "223.123.110.129",
+        "channel_id": "ch_green_ent",
+        "channel_name": "Green Ent.",
+        "watch_seconds": 15,
+        "date": "2026-11-30 22:57:10"
+    },
+    {
+        "userid": "869338",
+        "ip": "223.123.110.129",
+        "channel_id": "ch_green_ent",
+        "channel_name": "Green Ent.",
+        "watch_seconds": 15,
+        "date": "2026-11-30 22:57:25"
+    },
+    {
+        "userid": "869338",
+        "ip": "223.123.110.129",
+        "channel_id": "ch_green_ent",
+        "channel_name": "Green Ent.",
+        "watch_seconds": 1,
+        "date": "2026-11-30 22:57:28"
+    },
+    {
+        "userid": "869338",
+        "ip": "223.123.110.129",
+        "channel_id": "ch_green_ent",
+        "channel_name": "Green Ent.",
+        "watch_seconds": 1,
+        "date": "2026-11-30 22:57:35"
+    },
+    {
+        "userid": "869338",
+        "ip": "223.123.110.129",
+        "channel_id": "ch_green_ent",
+        "channel_name": "Green Ent.",
+        "watch_seconds": 14,
+        "date": "2026-11-30 22:57:49"
+    },
+    {
+        "userid": "869338",
+        "ip": "223.123.110.129",
+        "channel_id": "ch_geo_ent",
+        "channel_name": "Geo Ent.",
+        "watch_seconds": 10,
+        "date": "2026-11-30 22:58:00"
+    },
+    {
+        "userid": "869338",
+        "ip": "223.123.110.129",
+        "channel_id": "ch_geo_ent",
+        "channel_name": "Geo Ent.",
+        "watch_seconds": 5,
+        "date": "2026-11-30 22:58:05"
+    },
+    {
+        "userid": "869338",
+        "ip": "223.123.110.129",
+        "channel_id": "ch_geo_ent",
+        "channel_name": "Geo Ent.",
+        "watch_seconds": 15,
+        "date": "2026-11-30 22:58:19"
+    },
+    {
+        "userid": "869338",
+        "ip": "223.123.110.129",
+        "channel_id": "ch_geo_ent",
+        "channel_name": "Geo Ent.",
+        "watch_seconds": 15,
+        "date": "2026-11-30 22:58:34"
+    },
+    {
+        "userid": "869338",
+        "ip": "223.123.110.129",
+        "channel_id": "ch_geo_ent",
+        "channel_name": "Geo Ent.",
+        "watch_seconds": 15,
+        "date": "2026-11-30 22:59:04"
+    },
+    {
+        "userid": "869338",
+        "ip": "223.123.110.129",
+        "channel_id": "ch_geo_ent",
+        "channel_name": "Geo Ent.",
+        "watch_seconds": 15,
+        "date": "2026-11-30 22:59:20"
+    }
+]

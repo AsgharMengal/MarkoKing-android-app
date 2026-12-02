@@ -1,0 +1,9 @@
+{
+    "version": "7.2",
+    "ticker_text": "Welcome to MarkoKING Live TV Web! Watch Live Sports, News, Dramas & Movies on Mobile & PC. Shortcuts: Space (Play/Pause) • F (Fullscreen) • M (Mute) • T (Theater) • R (Reload Stream) • Up/Down (Switch Channel)",
+    "android_version": "1.0",
+    "android_version_code": 1,
+    "android_force_update": false,
+    "android_apk_url": "https://markoking.free.nf",
+    "android_update_msg": "Naya MarkoKING TV Android update aa gaya hai! Continue dekhne ke liye naya update install karein."
+}

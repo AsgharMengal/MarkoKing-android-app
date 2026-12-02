@@ -1,0 +1,833 @@
+[
+    {
+        "id": 1777098891,
+        "userid": "916799",
+        "user": "Sufyan Arshad",
+        "wa": "",
+        "msg": "Reply from Pop-up: Good app",
+        "from_admin": false,
+        "read_by_admin": true,
+        "date": "2026-04-25 02:34:51"
+    },
+    {
+        "id": 1777190736,
+        "userid": "916799",
+        "user": "Admin",
+        "wa": "",
+        "msg": "Thanks 👍",
+        "from_admin": true,
+        "date": "2026-04-26 04:05:36",
+        "read_by_admin": true
+    },
+    {
+        "id": 1777269147,
+        "userid": "726104",
+        "user": "MarkoKING",
+        "wa": "",
+        "msg": "Hi",
+        "from_admin": false,
+        "read_by_admin": true,
+        "date": "2026-04-27 01:52:27"
+    },
+    {
+        "id": 1777269171,
+        "userid": "726104",
+        "user": "MarkoKING",
+        "wa": "03483582046",
+        "msg": "Hi",
+        "from_admin": false,
+        "read_by_admin": true,
+        "date": "2026-04-27 01:52:51"
+    },
+    {
+        "id": 1777269189,
+        "userid": "726104",
+        "user": "MarkoKING",
+        "wa": "03483582046",
+        "msg": "Ok",
+        "from_admin": false,
+        "read_by_admin": true,
+        "date": "2026-04-27 01:53:09"
+    },
+    {
+        "id": 1777269252,
+        "userid": "726104",
+        "user": "Admin",
+        "wa": "",
+        "msg": "Thanks 👍",
+        "from_admin": true,
+        "date": "2026-04-27 01:54:12",
+        "read_by_admin": true
+    },
+    {
+        "id": 1777269330,
+        "userid": "150425",
+        "user": "Admin",
+        "wa": "",
+        "msg": "Thanks for your support 😌",
+        "from_admin": true,
+        "date": "2026-04-27 01:55:30",
+        "read_by_admin": true
+    },
+    {
+        "id": 1777269560,
+        "userid": "726104",
+        "user": "MarkoKING",
+        "wa": "",
+        "msg": "Reply from Pop-up: Koi masala nahin",
+        "from_admin": false,
+        "read_by_admin": true,
+        "date": "2026-04-27 01:59:20"
+    },
+    {
+        "id": 1777316023,
+        "userid": "150425",
+        "user": "Admin",
+        "wa": "",
+        "msg": "Thanks 👍",
+        "from_admin": true,
+        "date": "2026-04-27 14:53:43",
+        "read_by_admin": true
+    },
+    {
+        "id": 1777316064,
+        "userid": "726104",
+        "user": "Admin",
+        "wa": "",
+        "msg": "Thanks 👍",
+        "from_admin": true,
+        "date": "2026-04-27 14:54:24",
+        "read_by_admin": true
+    },
+    {
+        "id": 1777516977,
+        "userid": "253071",
+        "user": "Umarsaleem",
+        "wa": "",
+        "msg": "Reply from Pop-up: Umar",
+        "from_admin": false,
+        "read_by_admin": true,
+        "date": "2026-04-29 22:42:57"
+    },
+    {
+        "id": 1777564350,
+        "userid": "319290",
+        "user": "Zubair",
+        "wa": "",
+        "msg": "Reply from Pop-up: Hello",
+        "from_admin": false,
+        "read_by_admin": true,
+        "date": "2026-04-30 11:52:30"
+    },
+    {
+        "id": 1777648235,
+        "userid": "319290",
+        "user": "Admin",
+        "wa": "",
+        "msg": "Welcome 😊",
+        "from_admin": true,
+        "date": "2026-05-01 11:10:35",
+        "read_by_admin": true
+    },
+    {
+        "id": 1777648253,
+        "userid": "253071",
+        "user": "Admin",
+        "wa": "",
+        "msg": "Welcome 😊",
+        "from_admin": true,
+        "date": "2026-05-01 11:10:53",
+        "read_by_admin": true
+    },
+    {
+        "id": 1777656903,
+        "userid": "534263",
+        "user": "Azam Aseer Pirkani",
+        "wa": "",
+        "msg": "Reply from Pop-up: Shukriyaaa",
+        "from_admin": false,
+        "read_by_admin": true,
+        "date": "2026-05-01 13:35:03"
+    },
+    {
+        "id": 1777659532,
+        "userid": "963283",
+        "user": "Malik Hamid",
+        "wa": "",
+        "msg": "Reply from Pop-up: Thanks",
+        "from_admin": false,
+        "read_by_admin": true,
+        "date": "2026-05-01 14:18:52"
+    },
+    {
+        "id": 1777663420,
+        "userid": "568289",
+        "user": "Shoaib",
+        "wa": "",
+        "msg": "Reply from Pop-up: G",
+        "from_admin": false,
+        "read_by_admin": true,
+        "date": "2026-05-01 15:23:40"
+    },
+    {
+        "id": 1777664018,
+        "userid": "534263",
+        "user": "Admin",
+        "wa": "",
+        "msg": "Welcome 😊 jani",
+        "from_admin": true,
+        "date": "2026-05-01 15:33:38",
+        "read_by_admin": true
+    },
+    {
+        "id": 1777664114,
+        "userid": "568289",
+        "user": "Admin",
+        "wa": "",
+        "msg": "Ap ko hamari app kasa laga bro ✅",
+        "from_admin": true,
+        "date": "2026-05-01 15:35:14",
+        "read_by_admin": true
+    },
+    {
+        "id": 1777664322,
+        "userid": "726104",
+        "user": "MarkoKING",
+        "wa": "",
+        "msg": "Reply from Pop-up: Koi masala nahin",
+        "from_admin": false,
+        "read_by_admin": false,
+        "date": "2026-05-01 15:38:42"
+    },
+    {
+        "id": 1777664351,
+        "userid": "726104",
+        "user": "MarkoKING",
+        "wa": "03483582046",
+        "msg": "Ok",
+        "from_admin": false,
+        "read_by_admin": false,
+        "date": "2026-05-01 15:39:11"
+    },
+    {
+        "id": 1777664398,
+        "userid": "726104",
+        "user": "MarkoKING",
+        "wa": "03483582040",
+        "msg": "G",
+        "from_admin": false,
+        "read_by_admin": false,
+        "date": "2026-05-01 15:39:58"
+    },
+    {
+        "id": 1777664441,
+        "userid": "963283",
+        "user": "Admin",
+        "wa": "",
+        "msg": "Welcome 😊",
+        "from_admin": true,
+        "date": "2026-05-01 15:40:41",
+        "read_by_admin": true
+    },
+    {
+        "id": 1777674858,
+        "userid": "252070",
+        "user": "123456789",
+        "wa": "",
+        "msg": "Reply from Pop-up: 1https:\/\/markoking.free.nf\/?i=1",
+        "from_admin": false,
+        "read_by_admin": true,
+        "date": "2026-05-01 18:34:18"
+    },
+    {
+        "id": 1777688696,
+        "userid": "990459",
+        "user": "Rrrttt",
+        "wa": "",
+        "msg": "Reply from Pop-up: Rrrt",
+        "from_admin": false,
+        "read_by_admin": true,
+        "date": "2026-05-01 22:24:56"
+    },
+    {
+        "id": 1777692347,
+        "userid": "275458",
+        "user": "Rana",
+        "wa": "",
+        "msg": "Reply from Pop-up: Hi",
+        "from_admin": false,
+        "read_by_admin": true,
+        "date": "2026-05-01 23:25:47"
+    },
+    {
+        "id": 1777693664,
+        "userid": "104916",
+        "user": "Zubair Sathio",
+        "wa": "",
+        "msg": "Reply from Pop-up: Zubair Sathio",
+        "from_admin": false,
+        "read_by_admin": true,
+        "date": "2026-05-01 23:47:44"
+    },
+    {
+        "id": 1777694673,
+        "userid": "101305",
+        "user": "Shahbaz",
+        "wa": "",
+        "msg": "Reply from Pop-up: Thanks",
+        "from_admin": false,
+        "read_by_admin": true,
+        "date": "2026-05-02 00:04:33"
+    },
+    {
+        "id": 1777698009,
+        "userid": "101305",
+        "user": "Admin",
+        "wa": "",
+        "msg": "Welcome 😊",
+        "from_admin": true,
+        "date": "2026-05-02 01:00:09",
+        "read_by_admin": true
+    },
+    {
+        "id": 1777698054,
+        "userid": "275458",
+        "user": "Admin",
+        "wa": "",
+        "msg": "G sir 🤗",
+        "from_admin": true,
+        "date": "2026-05-02 01:00:54",
+        "read_by_admin": true
+    },
+    {
+        "id": 1777698126,
+        "userid": "104916",
+        "user": "Admin",
+        "wa": "",
+        "msg": "Welcome 😊",
+        "from_admin": true,
+        "date": "2026-05-02 01:02:06",
+        "read_by_admin": true
+    },
+    {
+        "id": 1777698129,
+        "userid": "252070",
+        "user": "Admin",
+        "wa": "",
+        "msg": "Welcome 😊",
+        "from_admin": true,
+        "date": "2026-05-02 01:02:09",
+        "read_by_admin": true
+    },
+    {
+        "id": 1777698203,
+        "userid": "990459",
+        "user": "Admin",
+        "wa": "",
+        "msg": "Welcome 😊",
+        "from_admin": true,
+        "date": "2026-05-02 01:03:23",
+        "read_by_admin": true
+    },
+    {
+        "id": 1777698539,
+        "userid": "726104",
+        "user": "MarkoKING",
+        "wa": "",
+        "msg": "Reply from Pop-up: Ok",
+        "from_admin": false,
+        "read_by_admin": false,
+        "date": "2026-05-02 01:08:59"
+    },
+    {
+        "id": 1777698556,
+        "userid": "726104",
+        "user": "MarkoKING",
+        "wa": "",
+        "msg": "Hi",
+        "from_admin": false,
+        "read_by_admin": false,
+        "date": "2026-05-02 01:09:16"
+    },
+    {
+        "id": 1777698612,
+        "userid": "348440",
+        "user": "Admin",
+        "wa": "",
+        "msg": "Thank you bro 😊",
+        "from_admin": true,
+        "date": "2026-05-02 01:10:12",
+        "read_by_admin": true
+    },
+    {
+        "id": 1777724056,
+        "userid": "586279",
+        "user": "Aguyyff know",
+        "wa": "",
+        "msg": "Reply from Pop-up: Ayrryy know",
+        "from_admin": false,
+        "read_by_admin": true,
+        "date": "2026-05-02 08:14:16"
+    },
+    {
+        "id": 1777724328,
+        "userid": "586279",
+        "user": "Aguyyff know",
+        "wa": "",
+        "msg": "Reply from Pop-up: ASLAM",
+        "from_admin": false,
+        "read_by_admin": true,
+        "date": "2026-05-02 08:18:48"
+    },
+    {
+        "id": 1777747423,
+        "userid": "586279",
+        "user": "Admin",
+        "wa": "",
+        "msg": "Walaikum assalam",
+        "from_admin": true,
+        "date": "2026-05-02 14:43:43",
+        "read_by_admin": true
+    },
+    {
+        "id": 1777780455,
+        "userid": "988441",
+        "user": "Zeehan",
+        "wa": "",
+        "msg": "Reply from Pop-up: Ok",
+        "from_admin": false,
+        "read_by_admin": false,
+        "date": "2026-05-02 23:54:15"
+    },
+    {
+        "id": 1777780655,
+        "userid": "696320",
+        "user": "Zeehan",
+        "wa": "",
+        "msg": "Reply from Pop-up: Ok",
+        "from_admin": false,
+        "read_by_admin": true,
+        "date": "2026-05-02 23:57:35"
+    },
+    {
+        "id": 1777789033,
+        "userid": "765238",
+        "user": "03293422437",
+        "wa": "",
+        "msg": "Reply from Pop-up: 03293422437",
+        "from_admin": false,
+        "read_by_admin": true,
+        "date": "2026-05-03 02:17:13"
+    },
+    {
+        "id": 1777817076,
+        "userid": "802267",
+        "user": "Humzasain",
+        "wa": "",
+        "msg": "Reply from Pop-up: Thanks sir",
+        "from_admin": false,
+        "read_by_admin": true,
+        "date": "2026-05-03 10:04:36"
+    },
+    {
+        "id": 1777911309,
+        "userid": "802267",
+        "user": "Admin",
+        "wa": "",
+        "msg": "Welcome 😊",
+        "from_admin": true,
+        "date": "2026-05-04 12:15:09",
+        "read_by_admin": true
+    },
+    {
+        "id": 1777911330,
+        "userid": "765238",
+        "user": "Admin",
+        "wa": "",
+        "msg": "Thanks 👍",
+        "from_admin": true,
+        "date": "2026-05-04 12:15:30",
+        "read_by_admin": true
+    },
+    {
+        "id": 1777911336,
+        "userid": "696320",
+        "user": "Admin",
+        "wa": "",
+        "msg": "Welcome 😊",
+        "from_admin": true,
+        "date": "2026-05-04 12:15:36",
+        "read_by_admin": true
+    },
+    {
+        "id": 1778988450,
+        "userid": "369146",
+        "user": "Hamidsain",
+        "wa": "",
+        "msg": "Reply from Pop-up: Thanks",
+        "from_admin": false,
+        "read_by_admin": false,
+        "date": "2026-05-16 23:27:30"
+    },
+    {
+        "id": 1780630309,
+        "userid": "349433",
+        "user": "Ggulam",
+        "wa": "",
+        "msg": "Please add channel: Go",
+        "from_admin": false,
+        "read_by_admin": false,
+        "date": "2026-06-04 23:31:49"
+    },
+    {
+        "id": 1781296030,
+        "userid": "736967",
+        "user": "khan",
+        "wa": "",
+        "msg": "Reply from Pop-up: Hello dear I'm shah Faisal brohi",
+        "from_admin": false,
+        "read_by_admin": false,
+        "date": "2026-06-12 16:27:10"
+    },
+    {
+        "id": 1781296053,
+        "userid": "736967",
+        "user": "khan",
+        "wa": "",
+        "msg": "Reply from Pop-up: Hello dear I'm shah Faisal brohi",
+        "from_admin": false,
+        "read_by_admin": false,
+        "date": "2026-06-12 16:27:33"
+    },
+    {
+        "id": 1784268933,
+        "userid": "788245",
+        "user": "Rana Hashir",
+        "wa": "",
+        "msg": "Reply from Pop-up: Thanks 👍",
+        "from_admin": false,
+        "read_by_admin": false,
+        "date": "2026-07-17 02:15:33"
+    },
+    {
+        "id": 1784296666,
+        "userid": "372985",
+        "user": "Aliraza",
+        "wa": "",
+        "msg": "Reply from Pop-up: 03273671045",
+        "from_admin": false,
+        "read_by_admin": false,
+        "date": "2026-07-17 09:57:46"
+    },
+    {
+        "id": 1784375552,
+        "userid": "494304",
+        "user": "Muhammadjan",
+        "wa": "",
+        "msg": "Hi Adman kesi ho ap",
+        "from_admin": false,
+        "read_by_admin": true,
+        "date": "2026-07-18 07:52:32"
+    },
+    {
+        "id": 1785484756,
+        "userid": "722861",
+        "user": "sadia",
+        "wa": "",
+        "msg": "Reply from Pop-up: Good",
+        "from_admin": false,
+        "read_by_admin": true,
+        "date": "2026-07-31 03:59:16"
+    },
+    {
+        "id": 1785485193,
+        "userid": "722861",
+        "user": "Admin",
+        "wa": "",
+        "msg": "Thanks 👍",
+        "from_admin": true,
+        "date": "2026-07-31 04:06:33",
+        "read_by_admin": true
+    },
+    {
+        "id": 1785485258,
+        "userid": "494304",
+        "user": "Admin",
+        "wa": "",
+        "msg": "Alhamdulllah allah pak ka shukr hai",
+        "from_admin": true,
+        "date": "2026-07-31 04:07:38",
+        "read_by_admin": true
+    },
+    {
+        "id": 1785600359,
+        "userid": "571377",
+        "user": "Ahsan",
+        "wa": "",
+        "msg": "Reply from Pop-up: Ahsan",
+        "from_admin": false,
+        "read_by_admin": true,
+        "date": "2026-08-01 12:05:59"
+    },
+    {
+        "id": 1786519622,
+        "userid": "239293",
+        "user": "Test Marko",
+        "wa": "No number ",
+        "msg": "Hi🎉",
+        "from_admin": false,
+        "read_by_admin": true,
+        "date": "2026-08-12 03:27:02"
+    },
+    {
+        "id": 1786519689,
+        "userid": "239293",
+        "user": "Admin",
+        "wa": "",
+        "msg": "Thanks 👍",
+        "from_admin": true,
+        "date": "2026-08-12 03:28:09",
+        "read_by_admin": true
+    },
+    {
+        "id": 1786519733,
+        "userid": "571377",
+        "user": "Admin",
+        "wa": "",
+        "msg": "Thanks for using my app",
+        "from_admin": true,
+        "date": "2026-08-12 03:28:53",
+        "read_by_admin": true
+    },
+    {
+        "id": 1786519754,
+        "userid": "239293",
+        "user": "Admin",
+        "wa": "",
+        "msg": "Good",
+        "from_admin": true,
+        "date": "2026-08-12 03:29:14",
+        "read_by_admin": true
+    },
+    {
+        "id": 1786520030,
+        "userid": "239293",
+        "user": "Test Marko",
+        "wa": "No number ",
+        "msg": "Reply from Pop-up: Ok",
+        "from_admin": false,
+        "read_by_admin": true,
+        "date": "2026-08-12 03:33:50"
+    },
+    {
+        "id": 1786554564,
+        "userid": "210496",
+        "user": "Ashraf",
+        "wa": "",
+        "msg": "Reply from Pop-up: Nhi chl me hw",
+        "from_admin": false,
+        "read_by_admin": true,
+        "date": "2026-08-12 13:09:24"
+    },
+    {
+        "id": 1788305915,
+        "userid": "369146",
+        "user": "Hamidsain",
+        "wa": "",
+        "msg": "Reply from Pop-up: Thanks good app",
+        "from_admin": false,
+        "read_by_admin": false,
+        "date": "2026-09-01 19:38:35"
+    },
+    {
+        "id": 1790059584,
+        "userid": "210496",
+        "user": "Admin",
+        "wa": "",
+        "msg": "Kn sa channel",
+        "from_admin": true,
+        "date": "2026-09-22 02:46:24",
+        "read_by_admin": true
+    },
+    {
+        "id": 1790059677,
+        "userid": "239293",
+        "user": "Test Marko",
+        "wa": "",
+        "msg": "Hi",
+        "from_admin": false,
+        "read_by_admin": true,
+        "date": "2026-09-22 02:47:57"
+    },
+    {
+        "id": 1790059736,
+        "userid": "239293",
+        "user": "Admin",
+        "wa": "",
+        "msg": "Thanks 👍",
+        "from_admin": true,
+        "date": "2026-09-22 02:48:56",
+        "read_by_admin": true
+    },
+    {
+        "id": 1792562306,
+        "userid": "761954",
+        "user": "Markoking official",
+        "wa": "",
+        "msg": "Admin se rabta",
+        "from_admin": false,
+        "read_by_admin": false,
+        "date": "2026-10-21 01:58:26"
+    },
+    {
+        "id": 1792570707,
+        "userid": "239293",
+        "user": "Admin",
+        "wa": "",
+        "msg": "💚🔥",
+        "from_admin": true,
+        "date": "2026-10-21 04:18:27",
+        "read_by_admin": true
+    },
+    {
+        "id": 1792763210,
+        "userid": "380992",
+        "user": "malik",
+        "wa": "",
+        "msg": "ptv sports or tensports nahi chal rahe",
+        "from_admin": false,
+        "read_by_admin": true,
+        "date": "2026-10-23 09:46:50"
+    },
+    {
+        "id": 1792828779,
+        "userid": "347713",
+        "user": "Farhan",
+        "wa": "03337211093",
+        "msg": "Please add channel: inda vs nez",
+        "from_admin": false,
+        "read_by_admin": true,
+        "date": "2026-10-24 03:59:39"
+    },
+    {
+        "id": 1792829308,
+        "userid": "347713",
+        "user": "Farhan",
+        "wa": "03337211093",
+        "msg": "inda vs nez",
+        "from_admin": false,
+        "read_by_admin": true,
+        "date": "2026-10-24 04:08:28"
+    },
+    {
+        "id": 1792829379,
+        "userid": "347713",
+        "user": "Farhan",
+        "wa": "03337211093",
+        "msg": "Live match",
+        "from_admin": false,
+        "read_by_admin": true,
+        "date": "2026-10-24 04:09:39"
+    },
+    {
+        "id": 1792990632,
+        "userid": "347713",
+        "user": "Admin",
+        "wa": "",
+        "msg": "In progress bro",
+        "from_admin": true,
+        "date": "2026-10-26 00:57:12",
+        "read_by_admin": true
+    },
+    {
+        "id": 1792990664,
+        "userid": "380992",
+        "user": "Admin",
+        "wa": "",
+        "msg": "In progress bro",
+        "from_admin": true,
+        "date": "2026-10-26 00:57:44",
+        "read_by_admin": true
+    },
+    {
+        "id": 1793067903,
+        "userid": "654439",
+        "user": "Ahmad",
+        "wa": "03447393821",
+        "msg": "Aslam u alikum sports channel koi bhi nhi chalta😒",
+        "from_admin": false,
+        "read_by_admin": true,
+        "date": "2026-10-26 22:25:03"
+    },
+    {
+        "id": 1794141301,
+        "userid": "654439",
+        "user": "Admin",
+        "wa": "",
+        "msg": "In progress bro",
+        "from_admin": true,
+        "date": "2026-11-08 07:35:01",
+        "read_by_admin": true
+    },
+    {
+        "id": 1795772865,
+        "userid": "123456",
+        "user": "AndroidPreview",
+        "wa": "",
+        "msg": "Assalamu alaikum",
+        "from_admin": false,
+        "read_by_admin": true,
+        "date": "2026-11-27 04:47:45"
+    },
+    {
+        "id": 1795773694,
+        "userid": "123456",
+        "user": "Admin",
+        "wa": "",
+        "msg": "In walaikum assalam",
+        "from_admin": true,
+        "date": "2026-11-27 05:01:34",
+        "read_by_admin": true
+    },
+    {
+        "id": 1795840224,
+        "userid": "524823",
+        "user": "123marko",
+        "wa": "",
+        "msg": "hi",
+        "from_admin": false,
+        "read_by_admin": true,
+        "date": "2026-11-27 23:30:24"
+    },
+    {
+        "id": 1795840311,
+        "userid": "524823",
+        "user": "Admin",
+        "wa": "",
+        "msg": "💚🔥",
+        "from_admin": true,
+        "date": "2026-11-27 23:31:51",
+        "read_by_admin": true
+    },
+    {
+        "id": 1795840324,
+        "userid": "524823",
+        "user": "123marko",
+        "wa": "",
+        "msg": "Reply from Pop-up: o",
+        "from_admin": false,
+        "read_by_admin": false,
+        "date": "2026-11-27 23:32:04"
+    },
+    {
+        "id": 1796097555,
+        "userid": "869338",
+        "user": "MarkoKING Tv",
+        "wa": "",
+        "ip": "223.123.110.129",
+        "msg": "Goo",
+        "from_admin": false,
+        "read_by_admin": false,
+        "date": "2026-11-30 22:59:15"
+    }
+]

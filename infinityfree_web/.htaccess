@@ -1,0 +1,14 @@
+AddType application/manifest+json .webmanifest
+AddType application/javascript .js
+AddType image/png .png
+
+<Files "manifest.json">
+    ForceType application/manifest+json
+    Header set Cache-Control "no-cache, must-revalidate"
+</Files>
+
+<Files "sw.js">
+    ForceType application/javascript
+    Header set Service-Worker-Allowed "/"
+    Header set Cache-Control "no-cache, no-store, must-revalidate"
+</Files>

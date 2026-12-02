@@ -1,0 +1,6 @@
+{
+  "name": "MarkoKING TV",
+  "description": "MarkoKING Live TV Web & Mobile streaming app",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
